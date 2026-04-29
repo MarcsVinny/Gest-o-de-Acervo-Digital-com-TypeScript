@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acervo Digital — TypeScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>📖 Acervo Digital</h1>
+      <p>Atividade Prática — Programação para Internet I | IFPI Piripiri</p>
+    </header>
+
+    <main>
+
+      <!-- SEÇÃO 1: Acervo -->
+      <section class="card">
+        <h2>📚 Acervo Completo</h2>
+        <p class="descricao">Todos os livros cadastrados no sistema.</p>
+        <div id="lista-acervo"></div>
+      </section>
+
+      <!-- SEÇÃO 2: Buscar por ID -->
+      <section class="card">
+        <h2>🔍 Buscar Livro</h2>
+        <p class="descricao">
+          Encontre um livro específico pelo seu código de identificação.
+        </p>
+        <div class="controles">
+          <input id="input-busca" type="text" placeholder="Digite o código do livro (ex: 1 ou LV-003)" />
+          <button id="btn-buscar">Buscar</button>
+        </div>
+        <div id="resultado-busca"></div>
+      </section>
+
+      <!-- SEÇÃO 3: Atualizar livro -->
+      <section class="card">
+        <h2>✏️ Atualizar Livro</h2>
+        <p class="descricao">
+          Altere as informações de um livro. Preencha apenas os campos que deseja modificar.
+        </p>
+        <div class="controles grid">
+          <input id="upd-id" type="text" placeholder="Código do livro" />
+          <input id="upd-titulo" type="text" placeholder="Novo título (opcional)" />
+          <select id="upd-disponivel">
+            <option value="">-- Alterar disponibilidade (opcional) --</option>
+            <option value="true">✅ Disponível</option>
+            <option value="false">❌ Emprestado</option>
+          </select>
+          <button id="btn-atualizar">Atualizar</button>
+        </div>
+        <div id="resultado-atualizacao"></div>
+      </section>
+
+      <!-- SEÇÃO 4: Lista pública (LivroResumo) -->
+      <section class="card">
+        <h2>👁️ Catálogo Público</h2>
+        <p class="descricao">
+          Visualização simplificada do acervo para consulta pública.
+        </p>
+        <div id="lista-resumos"></div>
+      </section>
+
+      <!-- SEÇÃO 5: Categorias (Record) -->
+      <section class="card">
+        <h2>🗂️ Livros por Categoria</h2>
+        <p class="descricao">
+          Acervo organizado por áreas de conhecimento.
+        </p>
+        <div id="lista-categorias"></div>
+      </section>
+
+    </main>
+
+    <script type="module" src="src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+}
+
+header {
+  background: #3178c6;
+  color: white;
+  padding: 20px 32px;
+}
+
+header h1 { font-size: 1.8rem; }
+header p  { margin-top: 4px; font-size: 0.9rem; opacity: 0.85; }
+
+main {
+  max-width: 860px;
+  margin: 28px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ---- Card ---- */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  font-size: 1rem;
+  color: #3178c6;
+  border-bottom: 2px solid #e8e8e8;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 0.72rem;
+  background: #e8f0fe;
+  color: #3178c6;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: normal;
+  font-family: monospace;
+}
+
+.descricao {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* ---- Livro item ---- */
+.livro {
+  border-left: 4px solid #3178c6;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.livro.indisponivel {
+  border-left-color: #e74c3c;
+  opacity: 0.7;
+}
+
+.livro strong { display: block; margin-bottom: 2px; }
+.autor { font-size: 0.85rem; color: #666; }
+.status { display: inline-block; margin-top: 4px; font-size: 0.85rem; }
+
+.livro small {
+  display: block;
+  margin-top: 3px;
+  color: #999;
+  font-size: 0.78rem;
+}
+
+.tags {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag {
+  background: #e8f0fe;
+  color: #3178c6;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+/* ---- Controles (busca / atualização) ---- */
+.controles {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.controles.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.controles input,
+.controles select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.controles button {
+  padding: 8px 18px;
+  background: #3178c6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  grid-column: span 2;
+}
+
+.controles button:hover { background: #2563a8; }
+
+/* ---- Mensagens de resultado ---- */
+.msg {
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.msg.ok   { background: #d4edda; color: #155724; }
+.msg.erro { background: #f8d7da; color: #721c24; }
+
+/* ---- Categorias ---- */
+.categoria {
+  margin-bottom: 12px;
+}
+
+.categoria ul {
+  margin-top: 4px;
+  margin-left: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+code {
+  background: #eee;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-family: monospace;
+}

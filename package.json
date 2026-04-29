@@ -1,0 +1,12 @@
+{
+  "name": "acervo-digital",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir dist"
+  },
+  "devDependencies": {
+    "parcel": "^2.13.3",
+    "typescript": "^5.0.0"
+  }
+}
